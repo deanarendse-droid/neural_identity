@@ -1,0 +1,85 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Footer from "../components/Footer.astro";
+import Navbar from "../components/Navbar.astro";
+import SectionHeading from "../components/SectionHeading.astro";
+---
+
+<BaseLayout title="Investment Thesis | Neural Identity" description="Investor-grade overview of Neural Identity's venture selection criteria, funding model, and impact logic.">
+  <Fragment slot="nav">
+    <Navbar currentPath="/investment-thesis" />
+  </Fragment>
+
+  <section class="section-shell py-20 sm:py-24">
+    <SectionHeading eyebrow="Investment Thesis" title="An investor-grade model for building African deep-tech ventures with commercial discipline." description="We invest where technical defensibility, founder capability, and market relevance combine into a credible path to traction and long-term value creation." />
+  </section>
+
+  <section class="section-shell grid gap-6 pb-20 sm:pb-24 lg:grid-cols-2">
+    <article class="surface-panel p-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Target Ventures</p>
+      <h2 class="mt-4 font-display text-3xl font-semibold text-white">Pre-seed to early-stage companies with credible technical foundations.</h2>
+      <ul class="mt-6 space-y-4 text-sm leading-7 text-slate-400">
+        <li>Pre-seed and early-stage ventures led by founders with domain insight and execution potential.</li>
+        <li>MVP-stage businesses, typically around TRL 3-5+, where validation is underway and product learning is real.</li>
+        <li>Teams showing early traction, pilot activity, or a strong line of sight toward commercial engagement.</li>
+      </ul>
+    </article>
+    <article class="surface-panel p-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Commercial Focus</p>
+      <h2 class="mt-4 font-display text-3xl font-semibold text-white">We prioritise monetisable ventures solving urgent market problems.</h2>
+      <ul class="mt-6 space-y-4 text-sm leading-7 text-slate-400">
+        <li>Real-world problems with measurable economic or infrastructure consequences.</li>
+        <li>Business models capable of monetisation within 12 to 36 months.</li>
+        <li>Scalable platform logic, repeatable revenue mechanics, and room for category leadership.</li>
+      </ul>
+    </article>
+    <article class="surface-panel p-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Impact Criteria</p>
+      <h2 class="mt-4 font-display text-3xl font-semibold text-white">Value creation should extend beyond the cap table.</h2>
+      <ul class="mt-6 space-y-4 text-sm leading-7 text-slate-400">
+        <li>Job creation and high-value skills development within local ecosystems.</li>
+        <li>Support for youth-led and women-led innovation where capability and opportunity align.</li>
+        <li>Retention of African intellectual property and strategic value within regional markets.</li>
+      </ul>
+    </article>
+    <article class="surface-panel p-8">
+      <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Funding Model</p>
+      <h2 class="mt-4 font-display text-3xl font-semibold text-white">Flexible capital aligned to milestones, not vanity metrics.</h2>
+      <ul class="mt-6 space-y-4 text-sm leading-7 text-slate-400">
+        <li>Typical support range from R100k to R1.5M depending on venture stage and execution plan.</li>
+        <li>Milestone-based deployment linked to technical, operational, and commercial progress.</li>
+        <li>Non-dilutive or hybrid structures where appropriate, enabling capital efficiency and strategic alignment.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="section-shell pb-20 sm:pb-24">
+    <div class="surface-panel grid gap-8 px-8 py-10 lg:grid-cols-[0.95fr_1.05fr]">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Why It Works</p>
+        <h2 class="mt-4 font-display text-3xl font-semibold text-white">Our thesis combines venture logic with execution infrastructure.</h2>
+      </div>
+      <div class="grid gap-4">
+        <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5 text-sm leading-7 text-slate-400">We focus on founder capability and technical defensibility before chasing narrative momentum.</div>
+        <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5 text-sm leading-7 text-slate-400">We use structured support to shorten the distance between MVP-stage complexity and investable clarity.</div>
+        <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5 text-sm leading-7 text-slate-400">We believe Africa’s strongest venture outcomes will come from solving infrastructure, platform, and systems problems with depth.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-shell pb-20 sm:pb-24">
+    <div class="surface-panel px-8 py-10 text-center">
+      <p class="text-sm uppercase tracking-[0.24em] text-slate-400">Next Step</p>
+      <h2 class="mt-4 font-display text-3xl font-semibold text-white sm:text-4xl">Interested in partnering, funding, or applying?</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-base leading-8 text-slate-400">Start the conversation through our contact page and we’ll route your inquiry to the right engagement path.</p>
+      <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <a href="/contact" class="button-primary">Contact Neural Identity</a>
+        <a href="/" class="button-secondary">Back to Homepage</a>
+      </div>
+    </div>
+  </section>
+
+  <Fragment slot="footer">
+    <Footer />
+  </Fragment>
+</BaseLayout>

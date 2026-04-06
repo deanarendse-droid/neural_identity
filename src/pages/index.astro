@@ -1,0 +1,248 @@
+---
+import CTASection from "../components/CTASection.astro";
+import FocusCard from "../components/FocusCard.astro";
+import Footer from "../components/Footer.astro";
+import Logo from "../components/Logo.astro";
+import MetricCard from "../components/MetricCard.astro";
+import Navbar from "../components/Navbar.astro";
+import PortfolioCard from "../components/PortfolioCard.astro";
+import SectionHeading from "../components/SectionHeading.astro";
+import StepCard from "../components/StepCard.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const serviceBenefits = [
+  ["Zero Upfront Cost", "We structure engagement around validation first, reducing wasted spend before value is proven."],
+  ["Rapid Validation", "We test quickly against real workflows, real constraints, and business-critical outcomes."],
+  ["True Customization", "Every system is designed around your data, operations, and commercial objectives."],
+  ["Shared Ownership", "We build collaboratively so internal teams understand the system and can scale with confidence."],
+];
+
+const processSteps = [
+  ["01", "Discovery", "We map your workflows, data realities, and business goals to identify the highest-value AI opportunity."],
+  ["02", "Co-Development", "We design and build alongside your team so the system fits your operating environment from day one."],
+  ["03", "Testing & Iteration", "We validate performance in the loop, refining models, prompts, and integrations before rollout."],
+  ["04", "Deployment & Scale", "We deploy into production and support expansion across teams, use cases, and commercial priorities."],
+];
+
+const industries = [
+  ["Fintech", "Fraud analysis, workflow automation, compliance support, and smarter operational decisioning."],
+  ["Agri-tech", "Data-led coordination, field intelligence, and operational tools that shorten time-to-value."],
+  ["Deep-tech", "Applied AI systems for technically demanding products, internal platforms, and specialized workflows."],
+];
+---
+
+<BaseLayout
+  title="Neural Identity | Custom AI Solutions And Venture Incubation"
+  description="Neural Identity builds bespoke AI systems with businesses and runs a strong AI startup incubator for commercialization-ready founders."
+>
+  <Fragment slot="nav">
+    <Navbar currentPath="/" />
+  </Fragment>
+
+  <section class="relative overflow-hidden">
+    <div class="grid-overlay absolute inset-0"></div>
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(59,130,246,0.18),transparent_25%),radial-gradient(circle_at_82%_8%,rgba(139,92,246,0.18),transparent_24%)]"></div>
+    <div class="section-shell relative grid min-h-[calc(100vh-73px)] items-center gap-14 py-16 lg:grid-cols-[1.12fr_0.88fr] lg:py-24">
+      <div>
+        <span class="eyebrow fade-up">AI solutions company • Venture incubator • Africa-focused execution</span>
+        <h1 class="fade-up-delay mt-7 max-w-5xl font-display text-5xl font-bold tracking-tight text-white sm:text-6xl xl:text-7xl">
+          Custom AI Solutions. <span class="gradient-text">Built With You.</span> Proven Before You Pay.
+        </h1>
+        <p class="fade-up-delay mt-6 max-w-3xl text-lg leading-8 text-slate-300 sm:text-xl">
+          We design and deploy bespoke AI systems tailored to your business without upfront cost, without guesswork, and without wasted spend.
+        </p>
+        <div class="fade-up-delay mt-10 flex flex-col gap-3 sm:flex-row">
+          <a href="/contact" class="button-primary">Start a Project</a>
+          <a href="/contact" class="button-secondary">Talk to Us</a>
+        </div>
+        <div class="mt-10 flex flex-wrap gap-6 text-sm text-slate-400">
+          <span>Embedded inside real workflows</span>
+          <span>Designed around your data and operating reality</span>
+          <span>Built to reduce AI delivery risk</span>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="float-slow surface-panel relative overflow-hidden p-8 sm:p-10">
+          <div class="absolute -right-10 -top-10 h-44 w-44 rounded-full bg-primary/20 blur-3xl"></div>
+          <div class="absolute bottom-0 left-0 h-44 w-44 rounded-full bg-secondary/20 blur-3xl"></div>
+          <div class="absolute inset-0 opacity-10">
+            <Logo variant="gradient" size={124} className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 scale-[2.4]" />
+          </div>
+          <div class="relative grid gap-4">
+            <Logo variant="gradient" size={56} />
+            <div class="rounded-3xl border border-primary/20 bg-white/[0.04] p-5">
+              <p class="text-xs uppercase tracking-[0.24em] text-slate-400">Primary Offering</p>
+              <p class="mt-3 text-lg font-medium text-white">Bespoke AI systems designed for business outcomes, not generic demos.</p>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
+                <p class="text-sm text-slate-400">Delivery model</p>
+                <p class="mt-2 text-2xl font-semibold text-white">Collaborative and de-risked</p>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
+                <p class="text-sm text-slate-400">Secondary engine</p>
+                <p class="mt-2 text-2xl font-semibold text-white">AI startup incubation</p>
+              </div>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-5">
+              <p class="text-xs uppercase tracking-[0.24em] text-slate-400">Execution stance</p>
+              <p class="mt-3 text-base leading-7 text-slate-300">We work with operators, founders, and teams to move from opportunity to deployed capability with less failure and faster validation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-shell py-20 sm:py-24">
+    <div class="surface-panel grid gap-8 px-8 py-10 lg:grid-cols-[0.95fr_1.05fr]">
+      <div>
+        <span class="eyebrow">Why Neural Identity</span>
+        <h2 class="mt-5 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          AI projects fail when built in <span class="gradient-text">isolation.</span>
+        </h2>
+      </div>
+      <div class="text-base leading-8 text-slate-400 sm:text-lg">
+        <p>We work inside your workflows, using your data, to deliver real outcomes, not experiments.</p>
+        <p class="mt-4">That means tighter validation, lower implementation risk, and faster time-to-value for teams that need AI to perform in the real world.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section-shell py-20 sm:py-24">
+    <SectionHeading eyebrow="Bespoke AI Services" title="Custom AI systems, built through a collaborative and risk-free model." description="We craft bespoke AI systems tailored to your business through a hands-on delivery approach that prioritizes fit, speed, and measurable outcomes." />
+    <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+      {serviceBenefits.map(([title, description]) => (
+        <FocusCard title={title} description={description} />
+      ))}
+    </div>
+  </section>
+
+  <section id="how-it-works" class="section-shell py-20 sm:py-24">
+    <SectionHeading eyebrow="How It Works" title="A four-step build model that keeps delivery grounded in reality." description="We move from problem discovery to production deployment through a clear, collaborative process that keeps technical and commercial goals aligned." />
+    <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+      {processSteps.map(([step, title, description]) => (
+        <StepCard step={step} title={title} description={description} />
+      ))}
+    </div>
+  </section>
+
+  <section class="section-shell py-20 sm:py-24">
+    <div class="surface-panel px-8 py-10 sm:px-10">
+      <SectionHeading eyebrow="Industry Impact" title="Focused on sectors where failed AI experiments are expensive and speed matters." description="We work in industries where reduced failure rates and faster time-to-value create immediate operational and commercial upside." />
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        {industries.map(([title, description]) => (
+          <MetricCard value={title} label="Industry Focus" detail={description} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section-shell py-20 sm:py-24">
+    <SectionHeading eyebrow="Portfolio" title="Proof of execution across enterprise-grade digital systems." description="Our delivery model is grounded in real platform execution, premium product thinking, and systems built to operate beyond the prototype phase." />
+    <div class="mt-10">
+      <PortfolioCard title="AESP Holding Platform" description="Enterprise-grade digital infrastructure and platform execution delivered with a premium, production-ready standard." href="https://aespholding.netlify.app/" />
+    </div>
+  </section>
+
+  <section id="incubator" class="section-shell py-20 sm:py-24">
+    <div class="surface-panel border-white/15 bg-[linear-gradient(180deg,rgba(11,15,26,0.95),rgba(7,10,18,0.98))] px-8 py-10 sm:px-10">
+      <SectionHeading eyebrow="Incubator" title="From Concept to Commercialization - Built for AI Startups" description="We offer a comprehensive incubation program that accelerates AI-driven startups from idea to market-ready businesses." />
+      <p class="mt-6 max-w-4xl text-base leading-8 text-slate-400 sm:text-lg">
+        Our model integrates technical development, business strategy, and funding access, reducing risk in deep-tech environments.
+      </p>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <article class="rounded-[28px] border border-white/10 bg-white/[0.03] p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Technical Development</p>
+          <ul class="mt-5 space-y-3 text-sm leading-7 text-slate-400">
+            <li>AI model development</li>
+            <li>Data pipelines</li>
+            <li>MVP creation</li>
+            <li>Built with engineers and aligned to founder IP</li>
+          </ul>
+        </article>
+        <article class="rounded-[28px] border border-white/10 bg-white/[0.03] p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Business Support</p>
+          <ul class="mt-5 space-y-3 text-sm leading-7 text-slate-400">
+            <li>Business model refinement</li>
+            <li>Go-to-market strategy</li>
+            <li>Customer discovery</li>
+            <li>Regulatory guidance</li>
+          </ul>
+        </article>
+        <article class="rounded-[28px] border border-white/10 bg-white/[0.03] p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Funding Access</p>
+          <ul class="mt-5 space-y-3 text-sm leading-7 text-slate-400">
+            <li>Introductions to VCs, seed funds, grants</li>
+            <li>Pitch deck support</li>
+            <li>Investor readiness</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+        <article class="rounded-[28px] border border-white/10 bg-white/[0.03] p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Program Stages</p>
+          <div class="mt-5 grid gap-4">
+            <div class="rounded-3xl border border-white/10 bg-background/60 p-5">
+              <h3 class="font-display text-xl font-semibold text-white">1. Conceptualization</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Idea validation and feasibility workshops.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-background/60 p-5">
+              <h3 class="font-display text-xl font-semibold text-white">2. Development Phase</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Collaborative prototyping with an equity-light, de-risked approach.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-background/60 p-5">
+              <h3 class="font-display text-xl font-semibold text-white">3. Growth & Commercialization</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Market testing, revenue pilots, and scaling support.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="rounded-[28px] border border-white/10 bg-white/[0.03] p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.24em] text-primary">Outcomes</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Designed to improve startup survival and commercialization success.</h3>
+          <div class="mt-6 grid gap-4">
+            <div class="rounded-3xl border border-white/10 bg-background/60 p-5">
+              <p class="text-sm font-medium text-white">Fintech</p>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Operationally credible ventures with real market and infrastructure relevance.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-background/60 p-5">
+              <p class="text-sm font-medium text-white">Agri-tech</p>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Commercial pathways for high-impact agricultural systems and platform models.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-background/60 p-5">
+              <p class="text-sm font-medium text-white">Telematics</p>
+              <p class="mt-2 text-sm leading-7 text-slate-400">Applied AI and data products with measurable use in mobility, monitoring, and fleet operations.</p>
+            </div>
+          </div>
+          <div class="mt-8">
+            <p class="text-lg font-medium text-white">Have an AI Idea Worth Building?</p>
+            <a href="/contact" class="button-primary mt-4">Apply to Incubator</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <CTASection
+    title="Ready to De-Risk Your AI Journey?"
+    description="Whether you need a bespoke AI system for your business or a structured path for an AI startup, Neural Identity is built to move serious work forward."
+    primaryLabel="Start a Project"
+    primaryHref="/contact"
+    secondaryLabel="Apply to Incubator"
+    secondaryHref="/contact"
+  />
+
+  <section class="section-shell pb-20 sm:pb-24">
+    <div class="flex justify-center">
+      <a href="/contact" class="button-secondary">Contact Us</a>
+    </div>
+  </section>
+
+  <Fragment slot="footer">
+    <Footer />
+  </Fragment>
+</BaseLayout>

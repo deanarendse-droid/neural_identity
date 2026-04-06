@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+
+astro-dev.out.log
+astro-dev.err.log
+
+.DS_Store
+Thumbs.db

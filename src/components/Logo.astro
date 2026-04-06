@@ -1,0 +1,70 @@
+---
+interface Props {
+  variant?: "gradient" | "solid" | "mono";
+  size?: number;
+  className?: string;
+}
+
+const { variant = "solid", size = 40, className = "" } = Astro.props;
+
+const palette = {
+  gradient: {
+    stroke: "url(#logo-gradient)",
+    textClass: "bg-[linear-gradient(135deg,#93c5fd_0%,#3b82f6_38%,#8b5cf6_100%)] bg-clip-text text-transparent",
+    glow: "drop-shadow(0 0 20px rgba(59,130,246,0.4))",
+  },
+  solid: {
+    stroke: "#F8FAFC",
+    textClass: "text-white",
+    glow: "drop-shadow(0 0 10px rgba(59,130,246,0.24))",
+  },
+  mono: {
+    stroke: "#F8FAFC",
+    textClass: "text-white",
+    glow: "none",
+  },
+}[variant];
+---
+
+<span
+  class:list={["inline-flex items-center gap-3 transition duration-300 hover:scale-105", className]}
+  style={`filter:${palette.glow};`}
+  aria-label="Neural Identity"
+>
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 64 64"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    role="img"
+    aria-hidden="true"
+    class="shrink-0"
+  >
+    <defs>
+      <linearGradient id="logo-gradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#3B82F6"></stop>
+        <stop offset="1" stop-color="#8B5CF6"></stop>
+      </linearGradient>
+    </defs>
+    <path
+      d="M49.5 16.5C44.9 10.9 38.2 8 31.2 8C18.5 8 8.5 17.8 8.5 30.8C8.5 37.3 10.9 43.2 15.2 47.5C19.4 51.7 25.1 54 31.2 54H42.4"
+      stroke={palette.stroke}
+      stroke-width="4.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M18.7 30.5C18.7 23.5 22.2 17.7 27.6 17.7C31.5 17.7 33.6 20.7 35 24.1C36.5 27.8 37.9 31.7 41.4 31.7C44.5 31.7 46.3 29.1 46.3 25.8"
+      stroke={palette.stroke}
+      stroke-width="4.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="46.8" cy="24.9" r="2.8" fill={palette.stroke} />
+  </svg>
+
+  <span class:list={["font-display text-lg font-bold tracking-tight sm:text-xl", palette.textClass]}>
+    Neural Identity
+  </span>
+</span>

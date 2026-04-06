@@ -1,0 +1,22 @@
+---
+import Logo from "./Logo.astro";
+---
+
+<footer class="border-t border-white/10 bg-slate-950/70">
+  <div class="section-shell flex flex-col gap-10 py-10 md:flex-row md:items-end md:justify-between">
+    <div class="max-w-xl">
+      <a href="/" class="inline-flex">
+        <Logo variant="mono" size={34} />
+      </a>
+      <p class="mt-4 text-sm leading-7 text-slate-400">
+        Neural Identity is a digital incubator and venture builder backing AI, fintech, and deep-tech execution across Africa.
+      </p>
+    </div>
+    <div class="flex flex-col gap-2 text-sm text-slate-400 md:items-end">
+      <a class="transition hover:text-white" href="/investment-thesis">Investment Thesis</a>
+      <a class="transition hover:text-white" href="/contact">Contact</a>
+      <a class="transition hover:text-white" href="https://aespholding.netlify.app/" target="_blank" rel="noreferrer">AESP Holding Platform</a>
+      <p class="pt-2 text-xs uppercase tracking-[0.2em] text-slate-500">Built for static Netlify deployment</p>
+    </div>
+  </div>
+</footer>
